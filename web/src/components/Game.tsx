@@ -717,10 +717,10 @@ export function Game({ onScore, onGameOver, onStats, paused }: GameProps) {
   }, []);
 
   return (
-    <div className="w-full h-full" style={{ background: "#0a0a0a" }}>
+    <div className="w-full h-full bg-neutral-950">
       <canvas
         ref={canvasRef}
-        style={{ display: "block", width: "100%", height: "100%", touchAction: "none" }}
+        className="block w-full h-full touch-none"
       />
     </div>
   );

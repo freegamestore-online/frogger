@@ -77,10 +77,10 @@ export default function App() {
           actions={<GameAuth />}
           rules={
             <div>
-              <h3 style={{ fontWeight: 700 }}>Road Hopper</h3>
-              <h4 style={{ fontWeight: 600 }}>Rules</h4>
+              <h3 className="font-bold">Road Hopper</h3>
+              <h4 className="font-semibold">Rules</h4>
               <ul><li>Cross roads dodging traffic, then cross rivers riding logs</li><li>Reach all 5 home spots to complete the level</li><li>Don't get hit or fall in the water</li></ul>
-              <h4 style={{ fontWeight: 600 }}>Controls</h4>
+              <h4 className="font-semibold">Controls</h4>
               <ul><li>Arrow keys, WASD, tap, or swipe to move</li></ul>
             </div>
           }
@@ -93,13 +93,12 @@ export default function App() {
         ) : (
           <div className="flex flex-col items-center justify-center h-full gap-4">
             <p
-              className="text-xl font-bold"
-              style={{ color: "var(--danger)", fontFamily: "Fraunces, serif" }}
+              className="text-xl font-bold text-danger font-display"
             >
               Game Over! Score: {score}
             </p>
             <GameButton onClick={start}>Play Again</GameButton>
-            <p className="text-xs" style={{ color: "var(--muted)" }}>
+            <p className="text-xs text-muted">
               Press Space or Enter to start
             </p>
           </div>
